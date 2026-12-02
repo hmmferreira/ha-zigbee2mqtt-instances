@@ -3,7 +3,7 @@
 This is an **extra instance** of the official, stable Zigbee2MQTT app, so you can run
 one Zigbee2MQTT per coordinator (for example one per floor, or one for a garage).
 It runs the same released image and version as the official app
-(`ghcr.io/zigbee2mqtt/zigbee2mqtt-{arch}`, version `2.14.3-1`).
+(`ghcr.io/zigbee2mqtt/zigbee2mqtt-{arch}`, version `2.14.4-1`).
 
 ## Before you start
 
